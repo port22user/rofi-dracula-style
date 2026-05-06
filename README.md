@@ -1,6 +1,6 @@
 # A Dracula theme for Rofi
 
-# Screanshot
+# Screenshot
 <img width="520" height="470" alt="изображение" src="https://github.com/user-attachments/assets/37200e8a-7245-4602-98f7-cf2c36a8572b" />
 
 
